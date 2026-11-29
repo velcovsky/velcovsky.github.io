@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://velcovsky.github.io/</loc></url>
+  <url><loc>https://velcovsky.github.io/Contact.html</loc></url>
+
+  <!-- SEZ – topič -->
+  <url><loc>https://velcovsky.github.io/sez/sez.html</loc></url>
+  <url><loc>https://velcovsky.github.io/sez/sez_test.html</loc></url>
+  <url><loc>https://velcovsky.github.io/sez/sez_text.html</loc></url>
+
+  <!-- Autodesk -->
+  <url><loc>https://velcovsky.github.io/konst/index.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/ilogic.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/vba.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/programs.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/inv_button.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/Acad_button.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/edit_text.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/pdf.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/export_xls.html</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/jpg.html</loc></url>
+
+  <!-- Technické kreslení -->
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/uvod%20do%20TK%20I.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/Zadani-%20Pravouhle%20promitani/Zadani%20-%20Pravouhle%20promitani.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/Zadani%20-%20Doplnovani%20prumetu/Zadani%20-%20Doplnovani%20prumetu.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/zadani%20-%20rezy%20a%20prurezy/zadani%20-%20rezy%20a%20prurezy.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/zadani%20-%20kotovani/Zadani%20-%20kotovani.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/Zadani%20-%20Sroubove%20spoje/zadani%20-%20sroubove%20spoje.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/zadani%20-%20hridel/zadani%20-%20hridel.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/zadani%20-%20sestava/Zadani%20-%20sestava.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora%20-%20Pravouhle%20promitani/podpora-%20pravouhle%20promitani.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/Podpora%20-%20Doplnovani%20prumetu/Podpora%20-%20Doplnovani%20prumetu.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora%20-%20rezy%20a%20prurezy/podpora%20-%20rezy%20a%20prurezy.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora%20-%20kotovani/podpora%20-%20kotovani.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora-%20Sroubove%20spoje/podpora-%20Sroubove%20spoje.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora%20-%20hridel/podpora%20-%20hridel.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/podpora%20-%20sestava/podpora%20-%20sestava.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/tipy/tipy.htm</loc></url>
+  <url><loc>https://velcovsky.github.io/konst/web%20TK/tipy/DWF/dwf.htm</loc></url>
+
+  <!-- Křížovky -->
+  <url><loc>https://velcovsky.github.io/kriz/kriz.html</loc></url>
+</urlset>
